@@ -37,7 +37,7 @@ This page describes endpoints that are related to user session.
 
 ### Parameters
 
-| Key | Type | Required | example | Note |
+| Key | Type | Required | Example | Note |
 | - | - | - | - | - |
 | email | String | No | `'admin@example.com'` | User email. |
 | username | String | No | `'user-name'` | Username. |
