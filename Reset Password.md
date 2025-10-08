@@ -2,7 +2,7 @@ If a user forgets their password, the client can help reset it by using the APIs
 
 To reset a user's password involves two steps:
 
-1. **Submit the user's email** to make a password reset request. The server will generate a case, and a random verification code associated with the case will be sent to the user via email immediately. The case ID will be sent to the client via HTTP response.
+1. **Submit the user's email** to make a password reset request. The server will generate a case, and a random verification code associated with the case will be sent to the user via email immediately. The case ID will be returned to the client in the HTTP response.
 2. **Reset the password** by providing the case ID from step 1, the verification code the user received via email and the new password.
 
 ## Make a password reset request

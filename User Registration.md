@@ -2,7 +2,7 @@ This page describes endpoints that are related to user registration.
 
 User registration consists of two steps:
 
-1. **Submit basic user information** (email, username and password) to make a registration request. The server will generate a case to temporarily store the registration data, and a random verification code associated with the case will be sent to the user via email immediately. The case ID will be sent to the client via HTTP response.
+1. **Submit basic user information** (email, username and password) to make a registration request. The server will generate a case to temporarily store the registration data, and a random verification code associated with the case will be sent to the user via email immediately. The case ID will be returned to the client in the HTTP response.
 2. **Complete the registration** by providing the case ID from step 1 and the verification code the user received via email.
 
 ## Make a registration request
