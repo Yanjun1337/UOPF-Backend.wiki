@@ -1,4 +1,9 @@
-If a user forget their password, the client can help reset it by taking advantage of the APIs described below.
+If a user forgets their password, the client can help reset it by using the APIs described below.
+
+To reset a user's password involves two steps:
+
+1. **Submit the user's email** to make a password reset request. The server will generate a case, and a random verification code associated with the case will be sent to the user via email immediately. The case ID will be sent to the client via HTTP response.
+2. **Reset the password** by providing the case ID from step 1, the verification code the user received via email and the new password.
 
 ## Make a password reset request
 
@@ -31,9 +36,9 @@ If a user forget their password, the client can help reset it by taking advantag
 | - | - | - | - | - |
 | case | Integer | Yes | `12` | ID of the case. |
 | code | String | Yes | `'123456'` | Verification code the user received via email. (Attention: this is a **string**.) |
-| password | String | No | `'newPassword'` | New user password. |
+| password | String | No | `'newPassword'` | New user password. Must be at least 6 characters long. |
 
-If the `password` parameter is not provided, the server will only verify whether the verification code is valid without changing the password.
+If the `password` parameter is **not provided**, the server will only verify whether the verification code is valid without changing the password.
 
 ### Response
 
