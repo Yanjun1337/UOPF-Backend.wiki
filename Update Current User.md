@@ -8,7 +8,7 @@ For fields that require multiple steps to update, the case mechanism must be use
 
 ### Interpolation
 
-`key`
+`{key}`
 
 | Value | Description |
 | - | - |
@@ -80,7 +80,7 @@ This endpoint allows updating both nickname and personal domain of the current u
 
 ### Interpolation
 
-`key`
+`{key}`
 
 | Value | Description |
 | - | - |
