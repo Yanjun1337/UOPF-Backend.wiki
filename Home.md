@@ -1,1 +1,1 @@
-Welcome to the UOPF-Backend wiki!
+This is the WiKi Page for University of Pacific Forum Backend.
