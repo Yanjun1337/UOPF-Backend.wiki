@@ -89,7 +89,7 @@ The `{id}` variable is supposed to be numeric ID of a specific post.
 
 | Key | Type | Required | Example | Note |
 | - | - | - | - | - |
-| content | String | Yes | `'What a day!'` | Contents of the mini post or the repost in plain text format. Up to 140 characters (emoji counts as one character). |
+| content | String | Yes | `'What a day!'` | Contents of the mini post or the repost in plain text format. Up to 140 characters (emoji count as one character). |
 | parent | Integer | No | `12` | ID of the parent post. Provide this when publishing a repost. |
 | images | Array | No | `[ 12, 13 ]` | IDs of images uploaded with the Image Uploading API. Up to 9 items. The order of elements in this array matters. |
 
