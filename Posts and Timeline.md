@@ -208,7 +208,7 @@ See the 'Upload Image' page.
 | - | - | - | - | - |
 | type | String | Yes | `'report'` | Always provide `'report'`. |
 | id | Integer | Yes | `12` | ID of the post to report. |
-| cause | String | Yes | `'Contents of the post violated one of the community rules.'` | Reason for reporting. |
+| cause | String | Yes | `'The contents of this post violates one of the community rules.'` | Reason for reporting. |
 
 ### Response
 
