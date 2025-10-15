@@ -151,11 +151,11 @@ The `{id}` variable is supposed to be numeric ID of a specific post.
 
 `(object) Error`
 
-## Upload an image as the current user
+## Upload an image as the current user (for use in a post)
 
 `POST posts/upload/`
 
-The uploaded image is prepared for future use in a post.
+The uploaded image will be reserved for later use in a post.
 
 ### Parameters
 
