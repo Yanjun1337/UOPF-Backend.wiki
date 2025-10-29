@@ -605,6 +605,7 @@ Image = {
 
 If the `relationshipWith` parameter is provided in the `GET users/` request, the retrieved users may additionally include relationship-related fields:
 
+```
 User = {
   // Shared fields are omitted.
   ...,
@@ -615,6 +616,7 @@ User = {
   // If the user of `relationshipWith` follows this user, the relevant relationship will be provided here.
   followedBy: 3, // Embeddable as `(object) Relationship`.
 }
+```
 
 ### Additional data structures
 
@@ -639,6 +641,7 @@ Topic = {
 
 This structure represents a report.
 
+```
 Report = {
   id: 44,
   type: 'report',
@@ -652,3 +655,4 @@ Report = {
   // Post or comment that the report concerns.
   item: 12 // Embeddable as `(object) Post` or `(object) Comment`.
 }
+```
